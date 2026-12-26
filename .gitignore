@@ -3,28 +3,32 @@ __pycache__/
 *.py[cod]
 venv/
 .venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Node
+# Node.js
 node_modules/
 dist/
 build/
 
-# IDE
+# IDE and editor
 .vscode/
 .idea/
 
 # Logs
 *.log
 
-# Database
+# Database files
 *.db
 *.sqlite3
 
-# OS
+# Operating system
 .DS_Store
 Thumbs.db
